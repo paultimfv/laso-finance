@@ -2,7 +2,7 @@
 
 Dashboard and onchain data pipeline for Laso Finance.
 
-Live: https://laso-finance.vercel.app
+Live: https://laso.paultimofeev.com
 
 ## Data
 
