@@ -1,35 +1,35 @@
 {
  "built_at": "2026-12-05",
  "coverage": {
-  "ethereum": "2026-12-04",
+  "ethereum": "2026-12-05",
   "arbitrum": "2026-12-04",
   "optimism": "2026-12-04",
-  "base": "2026-12-04",
+  "base": "2026-12-05",
   "polygon": "2026-12-04",
-  "bnb": "2026-12-04",
+  "bnb": "2026-12-05",
   "solana": "2026-12-05"
  },
  "totals": {
-  "volume_usd": 33370523.652196184,
-  "deposits": 94538,
-  "senders": 24320
+  "volume_usd": 33377978.480602182,
+  "deposits": 94552,
+  "senders": 24323
  },
  "by_address": [
   {
    "address": "0x3291e96b3bff7ed56e3ca8364273c5b4654b2b37",
    "chain": "ethereum",
    "flow": "Main EVM deposit (reloadable + account balance)",
-   "volume_usd": 8400705.816280723,
-   "deposits": 20294,
+   "volume_usd": 8402522.276280724,
+   "deposits": 20297,
    "first": "2022-08-05",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   {
    "address": "3MZVk97x9SeRxbYpc3jhzRfU2fyA3emYutnqfn9kNfYX",
    "chain": "solana",
    "flow": "Account balance (Solana) + agent sweeps",
-   "volume_usd": 5517935.530735973,
-   "deposits": 13349,
+   "volume_usd": 5523550.859141974,
+   "deposits": 13357,
    "first": "2024-01-06",
    "last": "2026-12-05"
   },
@@ -118,10 +118,10 @@
    "address": "0x3291e96b3bff7ed56e3ca8364273c5b4654b2b37",
    "chain": "base",
    "flow": "Main EVM deposit (reloadable + account balance)",
-   "volume_usd": 492387.55685001065,
-   "deposits": 2223,
+   "volume_usd": 492399.20685001067,
+   "deposits": 2225,
    "first": "2024-03-22",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   {
    "address": "0xf0e0d6c3538e3cc109730c9decae25c41ebdbbd0",
@@ -154,10 +154,10 @@
    "address": "0x3291e96b3bff7ed56e3ca8364273c5b4654b2b37",
    "chain": "bnb",
    "flow": "Main EVM deposit (reloadable + account balance)",
-   "volume_usd": 214706.19130896693,
-   "deposits": 850,
+   "volume_usd": 214717.58130896694,
+   "deposits": 851,
    "first": "2023-07-12",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   {
    "address": "0xa2adaa6adfce3987cfa04db4d876d9cf7fab00fd",
@@ -1623,17 +1623,17 @@
   {
    "month": "2026-12-01",
    "chain": "base",
-   "volume_usd": 1228.907457
+   "volume_usd": 1240.557457
   },
   {
    "month": "2026-12-01",
    "chain": "bnb",
-   "volume_usd": 8613.369999999999
+   "volume_usd": 8624.759999999998
   },
   {
    "month": "2026-12-01",
    "chain": "ethereum",
-   "volume_usd": 99306.36634800001
+   "volume_usd": 101122.82634800002
   },
   {
    "month": "2026-12-01",
@@ -1648,18 +1648,18 @@
   {
    "month": "2026-12-01",
    "chain": "solana",
-   "volume_usd": 106161.69524100004
+   "volume_usd": 111777.02364700004
   }
  ],
- "volume_since_2024": 31862350.06227988,
- "volume_30d": 1340161.7911157282,
+ "volume_since_2024": 31869804.890685882,
+ "volume_30d": 1274623.7106387282,
  "solana_sweeps": {
-  "volume_usd": 1668498.7793,
-  "deposits": 4464,
+  "volume_usd": 1673543.487706,
+  "deposits": 4468,
   "addresses": 1215,
-  "volume_30d": 246215.492153,
-  "deposits_30d": 611,
-  "addresses_30d": 270,
+  "volume_30d": 251131.380559,
+  "deposits_30d": 614,
+  "addresses_30d": 269,
   "monthly": [
    {
     "month": "2026-01-01",
@@ -1718,8 +1718,8 @@
    },
    {
     "month": "2026-12-01",
-    "volume_usd": 32743.136676999995,
-    "deposits": 89
+    "volume_usd": 37787.84508299999,
+    "deposits": 93
    }
   ]
  },
@@ -1739,8 +1739,8 @@
   {
    "sender": "0x110077460258d8c409ee9c4c6f01b2229f9bc7d7",
    "chain": "ethereum",
-   "volume_usd": 483369.6999999999,
-   "deposits": 408
+   "volume_usd": 485186.15999999986,
+   "deposits": 411
   },
   {
    "sender": "0xcb39c5b0db9c5b6bd1d9273dccc2f98f532a8bc6",
