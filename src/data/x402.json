@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-05",
+ "as_of": "2026-12-06",
  "x402": {
   "volume_usd": 21414.292,
   "payments": 2162,
@@ -9,9 +9,9 @@
   "avg_usd": 9.904852913968549
  },
  "x402_30d": {
-  "volume_usd": 2700.908,
-  "payments": 311,
-  "payers": 70
+  "volume_usd": 2700.903,
+  "payments": 306,
+  "payers": 68
  },
  "other_in_usd": 468885.862768,
  "monthly": [
@@ -243,8 +243,8 @@
   }
  ],
  "outflows": {
-  "volume_usd": 937953.216789,
-  "transfers": 1318
+  "volume_usd": 937958.216789,
+  "transfers": 1319
  },
  "top_destinations": [
   {
