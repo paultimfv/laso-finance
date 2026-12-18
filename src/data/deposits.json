@@ -10,9 +10,9 @@
   "solana": "2026-12-18"
  },
  "totals": {
-  "volume_usd": 33892798.96725918,
-  "deposits": 95220,
-  "senders": 24448
+  "volume_usd": 33898105.16224218,
+  "deposits": 95224,
+  "senders": 24449
  },
  "by_address": [
   {
@@ -28,8 +28,8 @@
    "address": "3MZVk97x9SeRxbYpc3jhzRfU2fyA3emYutnqfn9kNfYX",
    "chain": "solana",
    "flow": "Account balance (Solana) + agent sweeps",
-   "volume_usd": 5716496.944606976,
-   "deposits": 13641,
+   "volume_usd": 5721753.139589976,
+   "deposits": 13644,
    "first": "2024-01-06",
    "last": "2026-12-18"
   },
@@ -118,8 +118,8 @@
    "address": "0x3291e96b3bff7ed56e3ca8364273c5b4654b2b37",
    "chain": "base",
    "flow": "Main EVM deposit (reloadable + account balance)",
-   "volume_usd": 510896.20025601075,
-   "deposits": 2304,
+   "volume_usd": 510946.20025601075,
+   "deposits": 2305,
    "first": "2024-03-22",
    "last": "2026-12-18"
   },
@@ -1623,7 +1623,7 @@
   {
    "month": "2026-12-01",
    "chain": "base",
-   "volume_usd": 20659.550862999993
+   "volume_usd": 20709.550862999993
   },
   {
    "month": "2026-12-01",
@@ -1648,18 +1648,18 @@
   {
    "month": "2026-12-01",
    "chain": "solana",
-   "volume_usd": 424143.73663100024
+   "volume_usd": 429399.93161400023
   }
  ],
- "volume_since_2024": 32384625.37734288,
- "volume_30d": 1299601.5597332683,
+ "volume_since_2024": 32389931.57232588,
+ "volume_30d": 1302377.5439172683,
  "solana_sweeps": {
-  "volume_usd": 1799367.355145,
-  "deposits": 4708,
+  "volume_usd": 1804623.550128,
+  "deposits": 4711,
   "addresses": 1260,
-  "volume_30d": 280685.765114,
-  "deposits_30d": 592,
-  "addresses_30d": 248,
+  "volume_30d": 285360.889298,
+  "deposits_30d": 591,
+  "addresses_30d": 246,
   "monthly": [
    {
     "month": "2026-01-01",
@@ -1718,8 +1718,8 @@
    },
    {
     "month": "2026-12-01",
-    "volume_usd": 163611.71252200005,
-    "deposits": 333
+    "volume_usd": 168867.90750500004,
+    "deposits": 336
    }
   ]
  },
