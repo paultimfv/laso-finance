@@ -9,11 +9,11 @@
   "avg_usd": 10.671821075268817
  },
  "x402_30d": {
-  "volume_usd": 4210.952,
-  "payments": 239,
+  "volume_usd": 4210.95,
+  "payments": 237,
   "payers": 79
  },
- "other_in_usd": 486278.696174,
+ "other_in_usd": 486443.696174,
  "monthly": [
   {
    "month": "2025-01-01",
@@ -156,7 +156,7 @@
   {
    "month": "2026-12-01",
    "x402_usd": 3952.4450000000106,
-   "transfer_usd": 18112.650863,
+   "transfer_usd": 18277.650863,
    "x402_payments": 189
   }
  ],
