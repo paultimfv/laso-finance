@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-22",
+ "built_at": "2026-12-23",
  "coverage": {
   "ethereum": "2026-12-22",
   "arbitrum": "2026-12-22",
@@ -7,11 +7,11 @@
   "base": "2026-12-22",
   "polygon": "2026-12-22",
   "bnb": "2026-12-22",
-  "solana": "2026-12-22"
+  "solana": "2026-12-23"
  },
  "totals": {
-  "volume_usd": 34097174.41866605,
-  "deposits": 95449,
+  "volume_usd": 34098838.93927705,
+  "deposits": 95454,
   "senders": 24485
  },
  "by_address": [
@@ -28,10 +28,10 @@
    "address": "3MZVk97x9SeRxbYpc3jhzRfU2fyA3emYutnqfn9kNfYX",
    "chain": "solana",
    "flow": "Account balance (Solana) + agent sweeps",
-   "volume_usd": 5795897.425223977,
-   "deposits": 13743,
+   "volume_usd": 5797485.857419977,
+   "deposits": 13747,
    "first": "2024-01-06",
-   "last": "2026-12-22"
+   "last": "2026-12-23"
   },
   {
    "address": "8P9JiLTZSUZEhaBNPabrqVjKC9brZ87FJhhxNdVNabSq",
@@ -82,8 +82,8 @@
    "address": "0x76630b66b0cf7858186dc7031ad1e7e29a13168c",
    "chain": "arbitrum",
    "flow": "Account balance (Arbitrum) + BTC swap treasury",
-   "volume_usd": 736058.4322741015,
-   "deposits": 2355,
+   "volume_usd": 736134.5206891015,
+   "deposits": 2356,
    "first": "2023-12-06",
    "last": "2026-12-22"
   },
@@ -1618,7 +1618,7 @@
   {
    "month": "2026-12-01",
    "chain": "arbitrum",
-   "volume_usd": 57641.41213800001
+   "volume_usd": 57717.500553000005
   },
   {
    "month": "2026-12-01",
@@ -1648,18 +1648,18 @@
   {
    "month": "2026-12-01",
    "chain": "solana",
-   "volume_usd": 561714.886271
+   "volume_usd": 563303.318467
   }
  ],
- "volume_since_2024": 32589000.82874975,
- "volume_30d": 1357788.1297178671,
+ "volume_since_2024": 32590665.34936075,
+ "volume_30d": 1351485.575587867,
  "solana_sweeps": {
-  "volume_usd": 1891813.933778,
-  "deposits": 4829,
+  "volume_usd": 1893402.365974,
+  "deposits": 4833,
   "addresses": 1280,
-  "volume_30d": 323279.825679,
-  "deposits_30d": 623,
-  "addresses_30d": 250,
+  "volume_30d": 324178.257875,
+  "deposits_30d": 626,
+  "addresses_30d": 251,
   "monthly": [
    {
     "month": "2026-01-01",
@@ -1718,8 +1718,8 @@
    },
    {
     "month": "2026-12-01",
-    "volume_usd": 256058.29115500004,
-    "deposits": 454
+    "volume_usd": 257646.72335100002,
+    "deposits": 458
    }
   ]
  },
