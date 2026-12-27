@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-26",
+ "built_at": "2026-12-27",
  "coverage": {
   "ethereum": "2026-12-26",
   "arbitrum": "2026-12-26",
@@ -10,8 +10,8 @@
   "solana": "2026-12-26"
  },
  "totals": {
-  "volume_usd": 34180821.39990805,
-  "deposits": 95617,
+  "volume_usd": 34184209.31869405,
+  "deposits": 95628,
   "senders": 24519
  },
  "by_address": [
@@ -19,8 +19,8 @@
    "address": "0x3291e96b3bff7ed56e3ca8364273c5b4654b2b37",
    "chain": "ethereum",
    "flow": "Main EVM deposit (reloadable + account balance)",
-   "volume_usd": 8572154.60870272,
-   "deposits": 20446,
+   "volume_usd": 8574363.488702718,
+   "deposits": 20449,
    "first": "2022-08-05",
    "last": "2026-12-26"
   },
@@ -28,8 +28,8 @@
    "address": "3MZVk97x9SeRxbYpc3jhzRfU2fyA3emYutnqfn9kNfYX",
    "chain": "solana",
    "flow": "Account balance (Solana) + agent sweeps",
-   "volume_usd": 5828454.223882978,
-   "deposits": 13821,
+   "volume_usd": 5829394.053803978,
+   "deposits": 13825,
    "first": "2024-01-06",
    "last": "2026-12-26"
   },
@@ -37,8 +37,8 @@
    "address": "8P9JiLTZSUZEhaBNPabrqVjKC9brZ87FJhhxNdVNabSq",
    "chain": "solana",
    "flow": "USA reloadable (Solana)",
-   "volume_usd": 5344742.235456974,
-   "deposits": 8390,
+   "volume_usd": 5344742.284321974,
+   "deposits": 8391,
    "first": "2024-02-03",
    "last": "2026-12-26"
   },
@@ -118,8 +118,8 @@
    "address": "0x3291e96b3bff7ed56e3ca8364273c5b4654b2b37",
    "chain": "base",
    "flow": "Main EVM deposit (reloadable + account balance)",
-   "volume_usd": 514444.37793101073,
-   "deposits": 2346,
+   "volume_usd": 514660.5379310107,
+   "deposits": 2348,
    "first": "2024-03-22",
    "last": "2026-12-26"
   },
@@ -154,8 +154,8 @@
    "address": "0x3291e96b3bff7ed56e3ca8364273c5b4654b2b37",
    "chain": "bnb",
    "flow": "Main EVM deposit (reloadable + account balance)",
-   "volume_usd": 236457.29113483403,
-   "deposits": 901,
+   "volume_usd": 236480.29113483403,
+   "deposits": 902,
    "first": "2023-07-12",
    "last": "2026-12-26"
   },
@@ -1623,17 +1623,17 @@
   {
    "month": "2026-12-01",
    "chain": "base",
-   "volume_usd": 24611.728538
+   "volume_usd": 24827.888538
   },
   {
    "month": "2026-12-01",
    "chain": "bnb",
-   "volume_usd": 34308.53982586703
+   "volume_usd": 34331.53982586703
   },
   {
    "month": "2026-12-01",
    "chain": "ethereum",
-   "volume_usd": 296692.04877000017
+   "volume_usd": 298900.9287700002
   },
   {
    "month": "2026-12-01",
@@ -1648,18 +1648,18 @@
   {
    "month": "2026-12-01",
    "chain": "solana",
-   "volume_usd": 604756.3646899998
+   "volume_usd": 605696.2434759999
   }
  ],
- "volume_since_2024": 32672647.809991747,
- "volume_30d": 1308601.163835867,
+ "volume_since_2024": 32676035.728777748,
+ "volume_30d": 1272823.657964867,
  "solana_sweeps": {
-  "volume_usd": 1915618.420844,
-  "deposits": 4892,
+  "volume_usd": 1916058.250765,
+  "deposits": 4895,
   "addresses": 1295,
-  "volume_30d": 310306.086526,
-  "deposits_30d": 603,
-  "addresses_30d": 242,
+  "volume_30d": 310086.818594,
+  "deposits_30d": 604,
+  "addresses_30d": 243,
   "monthly": [
    {
     "month": "2026-01-01",
@@ -1718,8 +1718,8 @@
    },
    {
     "month": "2026-12-01",
-    "volume_usd": 279862.7782209999,
-    "deposits": 517
+    "volume_usd": 280302.6081419999,
+    "deposits": 520
    }
   ]
  },
@@ -1727,14 +1727,14 @@
   {
    "sender": "9sZEFeQDPyjjFjZM9jK6i6L5eWMCrTHB7pCWjU1k9WXR",
    "chain": "solana",
-   "volume_usd": 1101758.139208,
-   "deposits": 202
+   "volume_usd": 1102258.139208,
+   "deposits": 203
   },
   {
    "sender": "0x110077460258d8c409ee9c4c6f01b2229f9bc7d7",
    "chain": "ethereum",
-   "volume_usd": 652655.3999999998,
-   "deposits": 544
+   "volume_usd": 654864.2799999998,
+   "deposits": 547
   },
   {
    "sender": "3CF7wbYG2Drvz8bQMzrvSzxoLVPjuP2pkpxuhmcE7Xum",
@@ -1847,8 +1847,8 @@
   {
    "sender": "0x110077460258d8c409ee9c4c6f01b2229f9bc7d7",
    "chain": "bnb",
-   "volume_usd": 122370.40000000002,
-   "deposits": 237
+   "volume_usd": 122393.40000000002,
+   "deposits": 238
   },
   {
    "sender": "CreQJ2t94QK5dsxUZGXfPJ8Nx7wA9LHr5chxjSMkbNft",
