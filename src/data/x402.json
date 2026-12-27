@@ -243,14 +243,14 @@
   }
  ],
  "outflows": {
-  "volume_usd": 960370.616789,
-  "transfers": 1400
+  "volume_usd": 961012.986789,
+  "transfers": 1401
  },
  "top_destinations": [
   {
    "address": "0x05f81020bfb3e4c24d1721552be6fe6b45b1ed41",
-   "volume_usd": 581246.9641289999,
-   "transfers": 613
+   "volume_usd": 581889.3341289998,
+   "transfers": 614
   },
   {
    "address": "0x14956d67e85b124bf0abe9be157f32994ac87171",
