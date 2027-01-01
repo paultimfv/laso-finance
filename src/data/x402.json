@@ -9,11 +9,11 @@
   "avg_usd": 10.93192961266139
  },
  "x402_30d": {
-  "volume_usd": 5368.018,
-  "payments": 256,
-  "payers": 85
+  "volume_usd": 5351.567,
+  "payments": 253,
+  "payers": 84
  },
- "other_in_usd": 491321.250066,
+ "other_in_usd": 491406.260066,
  "monthly": [
   {
    "month": "2025-01-01",
@@ -162,7 +162,7 @@
   {
    "month": "2027-01-01",
    "x402_usd": 81.363,
-   "transfer_usd": 187.75,
+   "transfer_usd": 272.76,
    "x402_payments": 5
   }
  ],
@@ -249,8 +249,8 @@
   }
  ],
  "outflows": {
-  "volume_usd": 965516.806789,
-  "transfers": 1415
+  "volume_usd": 965615.986789,
+  "transfers": 1416
  },
  "top_destinations": [
   {
