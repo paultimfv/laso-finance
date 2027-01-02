@@ -9,9 +9,9 @@
   "avg_usd": 10.9256926910299
  },
  "x402_30d": {
-  "volume_usd": 5093.071,
-  "payments": 257,
-  "payers": 85
+  "volume_usd": 5093.07,
+  "payments": 256,
+  "payers": 84
  },
  "other_in_usd": 492006.260066,
  "monthly": [
@@ -249,8 +249,8 @@
   }
  ],
  "outflows": {
-  "volume_usd": 965755.486789,
-  "transfers": 1418
+  "volume_usd": 966655.486789,
+  "transfers": 1419
  },
  "top_destinations": [
   {
